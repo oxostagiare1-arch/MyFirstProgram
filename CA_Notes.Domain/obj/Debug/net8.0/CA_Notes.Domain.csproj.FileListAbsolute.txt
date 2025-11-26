@@ -1,0 +1,15 @@
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\bin\Debug\net8.0\CA_Notes.Domain.deps.json
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\bin\Debug\net8.0\CA_Notes.Domain.dll
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\bin\Debug\net8.0\CA_Notes.Domain.pdb
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\bin\Debug\net8.0\CA_Notes.Infrastructure.dll
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\bin\Debug\net8.0\CA_Notes.Infrastructure.pdb
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\obj\Debug\net8.0\CA_Notes.Domain.csproj.AssemblyReference.cache
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\obj\Debug\net8.0\CA_Notes.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\obj\Debug\net8.0\CA_Notes.Domain.AssemblyInfoInputs.cache
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\obj\Debug\net8.0\CA_Notes.Domain.AssemblyInfo.cs
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\obj\Debug\net8.0\CA_Notes.Domain.csproj.CoreCompileInputs.cache
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\obj\Debug\net8.0\CA_Notes.FF2FF4D7.Up2Date
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\obj\Debug\net8.0\CA_Notes.Domain.dll
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\obj\Debug\net8.0\refint\CA_Notes.Domain.dll
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\obj\Debug\net8.0\CA_Notes.Domain.pdb
+C:\Users\stagi\Downloads\CA_Notes\CA_Notes\CA_Notes.Domain\obj\Debug\net8.0\ref\CA_Notes.Domain.dll
